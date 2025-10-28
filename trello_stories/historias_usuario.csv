@@ -1,0 +1,5 @@
+Title,Description,Checklist
+"Ver perfil del estudiante","Tarjeta con nombre, documento, grado y resumen académico","Crear TarjetaPerfilEstudiante.jsx;Mostrar spinner;Manejar errores;Estilos"
+"Alertas de rendimiento","Alertas visuales según promedio","Crear AlertaRendimiento.jsx;Definir niveles;Integrar con backend;Testear"
+"Mensajes materias reprobadas","Mensajes por materia reprobada","Crear MensajeMateriasReprobadas.jsx;Obtener lista;Estilos críticos"
+"Ruta protegida perfil","Proteger ruta del perfil familiar","Crear RutaProtegida.jsx;Validar token;Redirigir a login"
